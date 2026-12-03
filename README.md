@@ -13,7 +13,7 @@ Dependency-free Node (18 or newer). MIT licensed. Not yet published to npm.
 - `missing`: not found in one or more expected sources.
 - `duplicate`: more than one row for the same item inside a single source.
 
-Keys are normalized before matching: case, spaces and hyphens are ignored, so `r3m-001` and `R3M 001` are the same item.
+Keys are normalized before matching: case, spaces and hyphens are ignored, so `AX-001` and `AX 001` are the same item.
 
 ## Command line
 
