@@ -1,0 +1,8 @@
+{
+  "sources": [
+    { "name": "inventory", "file": "inventory.csv", "key": "tag" },
+    { "name": "mdm", "file": "mdm.json", "key": ["tag", "old"] }
+  ],
+  "fields": ["serial", "owner"],
+  "expectIn": ["inventory", "mdm"]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "trueline",
+  "version": "0.1.0",
+  "description": "Reconcile many data sources (CSV or JSON) into one true list.",
+  "type": "module",
+  "main": "./src/trueline.mjs",
+  "exports": {
+    ".": "./src/trueline.mjs",
+    "./csv": "./src/csv.mjs"
+  },
+  "bin": { "trueline": "bin/trueline.mjs" },
+  "files": ["bin", "src", "LICENSE", "README.md"],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["reconcile", "csv", "data", "compare", "cli"],
+  "license": "MIT",
+  "author": "Damon Baxter",
+  "repository": { "type": "git", "url": "git+https://github.com/DamonBaxter/trueline.git" },
+  "private": true
+}

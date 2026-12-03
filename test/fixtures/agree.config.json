@@ -1,0 +1,7 @@
+{
+  "sources": [
+    { "name": "a", "file": "agree.csv", "key": "id" },
+    { "name": "b", "file": "agree.csv", "key": "id" }
+  ],
+  "fields": ["name"]
+}
